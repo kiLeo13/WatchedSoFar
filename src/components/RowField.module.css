@@ -1,0 +1,9 @@
+.field {
+  display: flex;
+  gap: 5px;
+}
+
+.fieldLabel {
+  color: rgba(240, 230, 255, 0.5);
+  font-weight: 400;
+}
