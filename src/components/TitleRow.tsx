@@ -14,12 +14,17 @@ export function TitleRow({ movie }: TitleRowProps): JSX.Element {
   return (
     <li className={styles.row}>
       <div className={styles.posterWrapper}>
-        <img className={styles.poster} src={toPosterUrl(movie.posterPath)} alt={movie.title} />
+        <img
+          className={styles.poster}
+          src={toPosterUrl(movie.posterPath)}
+          alt={movie.title}
+          draggable={false}
+        />
       </div>
       <div className={styles.content}>
         <header className={styles.header}>
           <h2 className={styles.title}>{movie.title}</h2>
-        {hasSeasons && (
+          {hasSeasons && (
             <>
               <span>•</span>
               <span className={styles.seasons}>{fmtSeasons(movie.seasonCount)}</span>

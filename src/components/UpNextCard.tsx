@@ -11,17 +11,19 @@ type UpNextCardProps = {
 export function UpNextCard({ title }: UpNextCardProps): JSX.Element {
   return (
     <div className={styles.container}>
-      <img className={styles.poster} src={toPosterUrl(title.backdropPath)} alt={title.title} />
+      <img
+        className={styles.poster}
+        src={toPosterUrl(title.backdropPath)}
+        alt={title.title}
+        draggable={false}
+      />
       <div className={styles.content}>
         <header>
           <h2 className={styles.title}>{title.title}</h2>
           <p className={styles.synopsis}>{title.synopsis}</p>
         </header>
         <div className={styles.body}>
-          <RowField
-            label='Gêneros'
-            value={fmtGenres(title.genres)}
-          />
+          <RowField label="Gêneros" value={fmtGenres(title.genres)} />
         </div>
       </div>
     </div>
