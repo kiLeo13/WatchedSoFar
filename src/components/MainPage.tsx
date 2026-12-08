@@ -19,8 +19,6 @@ export function MainPage(): JSX.Element {
           <span className={styles.subtitle}>
             Tenha em mente que esta lista será periodicamente atualizada conforme eu assistir os
             títulos, ou seja, ela pode nunca ser atualizada...
-            <br />
-            Ah, e não, esse site não será acomodado para mobile (talvez em breve).
           </span>
         </header>
         <div className={styles.contents}>
