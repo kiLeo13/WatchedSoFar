@@ -1,8 +1,10 @@
 import type { JSX } from 'react/jsx-runtime'
-import { toBackdropUrl, type Genre, type Title } from '../service/data'
+import { toBackdropUrl, type Title } from '../service/data'
+
+import { RowField } from './RowField'
+import { formatDate } from '../utils/timeUtils'
 
 import styles from './UpNextCard.module.css'
-import { RowField } from './RowField'
 
 type UpNextCardProps = {
   title: Title
@@ -24,12 +26,17 @@ export function UpNextCard({ title }: UpNextCardProps): JSX.Element {
         </header>
         <div className={styles.body}>
           <RowField label="Gêneros" value={fmtGenres(title.genres)} />
+          <RowField label="Publicado" value={formatDate(new Date(title.releaseDate))} />
         </div>
+        <img
+          className={styles.classification}
+          src={`/classifications/class_${title.ageRating}.png`}
+        />
       </div>
     </div>
   )
 }
 
-function fmtGenres(genres: Genre[]): string {
-  return genres.map((g) => g.name).join(', ')
+function fmtGenres(genres: string[]): string {
+  return genres.join(', ')
 }
