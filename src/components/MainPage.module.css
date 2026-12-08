@@ -1,0 +1,87 @@
+.mount {
+  position: absolute;
+  display: flex;
+  inset: 0;
+  background-color: var(--background-color);
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+}
+
+.title {
+  margin-bottom: 0;
+  width: fit-content;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: rgba(240, 230, 255, 0.5);
+  font-weight: 400;
+}
+
+.contents {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 20px;
+  padding: 0 50px;
+  overflow: hidden;
+}
+
+.left {
+  width: 400px;
+}
+
+.divider {
+  width: 1px;
+  background-color: rgba(240, 230, 255, 0.1);
+  margin: 0 20px;
+}
+
+.main {
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  flex: 1;
+}
+
+.titlesHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.titlesLabel {
+  margin: 0;
+}
+
+.disclaimer {
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+.list {
+  display: flex;
+  list-style: none;
+  flex-direction: column;
+  gap: 5px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  padding-right: 10px;
+  border-radius: 8px;
+  flex: 1;
+}
