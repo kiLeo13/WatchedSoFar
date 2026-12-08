@@ -1,5 +1,5 @@
 import type { JSX } from 'react/jsx-runtime'
-import { toPosterUrl, type Genre, type Title } from '../service/data'
+import { toBackdropUrl, type Genre, type Title } from '../service/data'
 
 import styles from './UpNextCard.module.css'
 import { RowField } from './RowField'
@@ -13,7 +13,7 @@ export function UpNextCard({ title }: UpNextCardProps): JSX.Element {
     <div className={styles.container}>
       <img
         className={styles.poster}
-        src={toPosterUrl(title.backdropPath)}
+        src={toBackdropUrl(title.backdropPath)}
         alt={title.title}
         draggable={false}
       />
