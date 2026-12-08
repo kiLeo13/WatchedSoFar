@@ -12,6 +12,7 @@ export type Title = {
   accent: number
   creators: string[]
   seasonCount: number
+  watched: boolean
   createdAt: Date
 }
 
@@ -33,6 +34,7 @@ const titles = [
     accent: 3487798,
     creators: ['Matthew López'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794715303520)
   },
   {
@@ -44,6 +46,7 @@ const titles = [
     accent: 4866873,
     creators: ['Luca Guadagnino'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794715338358)
   },
   {
@@ -55,6 +58,7 @@ const titles = [
     accent: 14362434,
     creators: ['Greg Berlanti'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794715354513)
   },
   {
@@ -66,6 +70,7 @@ const titles = [
     accent: 4757684,
     creators: ['Jacob Tierney'],
     seasonCount: 1,
+    watched: false,
     createdAt: new Date(1794715401871)
   },
   {
@@ -77,6 +82,7 @@ const titles = [
     accent: 3545363,
     creators: ['James Cameron'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794954724992)
   },
   {
@@ -88,6 +94,7 @@ const titles = [
     accent: 2438740,
     creators: ['James Cameron'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794954745251)
   },
   {
@@ -99,6 +106,7 @@ const titles = [
     accent: 2105376,
     creators: ['Keenen Ivory Wayans'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794954923246)
   },
   {
@@ -110,6 +118,7 @@ const titles = [
     accent: 2171940,
     creators: ['Frank Coraci'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794954991691)
   },
   {
@@ -121,6 +130,7 @@ const titles = [
     accent: 12500670,
     creators: ['John Singleton'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955237540)
   },
   {
@@ -132,6 +142,7 @@ const titles = [
     accent: 3552053,
     creators: ['Mark Steven Johnson'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955261377)
   },
   {
@@ -143,6 +154,7 @@ const titles = [
     accent: 2367520,
     creators: ['Shawn Levy'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955394829)
   },
   {
@@ -154,6 +166,7 @@ const titles = [
     accent: 4465184,
     creators: ['Chuck Russell'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955426931)
   },
   {
@@ -165,6 +178,7 @@ const titles = [
     accent: 2039327,
     creators: ['James Cameron'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955457466)
   },
   {
@@ -176,6 +190,7 @@ const titles = [
     accent: 1843753,
     creators: ['Paul Verhoeven'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955481328)
   },
   {
@@ -187,6 +202,7 @@ const titles = [
     accent: 2236962,
     creators: ['John McTiernan'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955544915)
   },
   {
@@ -198,6 +214,7 @@ const titles = [
     accent: 2659793,
     creators: ['Chris Wedge'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955572227)
   },
   {
@@ -209,6 +226,7 @@ const titles = [
     accent: 14277081,
     creators: ['Sylvester Stallone'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955592681)
   },
   {
@@ -220,6 +238,7 @@ const titles = [
     accent: 2565400,
     creators: ['Andrew Adamson', 'Vicky Jenson'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955609540)
   },
   {
@@ -231,6 +250,7 @@ const titles = [
     accent: 2171169,
     creators: ['Sylvester Stallone'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955708566)
   },
   {
@@ -242,6 +262,7 @@ const titles = [
     accent: 5805461,
     creators: ['Vince Gilligan'],
     seasonCount: 5,
+    watched: false,
     createdAt: new Date(1794955905702)
   },
   {
@@ -253,6 +274,7 @@ const titles = [
     accent: 2565400,
     creators: ['Frank Darabont'],
     seasonCount: 11,
+    watched: false,
     createdAt: new Date(1794955935054)
   },
   {
@@ -264,6 +286,7 @@ const titles = [
     accent: 3684408,
     creators: ['Peter Jackson'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794955956434)
   },
   {
@@ -275,6 +298,7 @@ const titles = [
     accent: 5583908,
     creators: ['Steven Spielberg'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956005705)
   },
   {
@@ -286,6 +310,7 @@ const titles = [
     accent: 3290937,
     creators: ['Steven Spielberg'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956044580)
   },
   {
@@ -297,6 +322,7 @@ const titles = [
     accent: 12500670,
     creators: ['Robert Zemeckis'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956109383)
   },
   {
@@ -308,6 +334,7 @@ const titles = [
     accent: 15850938,
     creators: ['Eric Darnell', 'Tom McGrath'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956154662)
   },
   {
@@ -319,6 +346,7 @@ const titles = [
     accent: 9906459,
     creators: ['John G. Avildsen'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956315423)
   },
   {
@@ -330,6 +358,7 @@ const titles = [
     accent: 10077658,
     creators: ['Walter Salles'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956332508)
   },
   {
@@ -341,6 +370,7 @@ const titles = [
     accent: 403510,
     creators: ['George Miller'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956376762)
   },
   {
@@ -352,6 +382,7 @@ const titles = [
     accent: 2764857,
     creators: ['Paul W. S. Anderson'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956416386)
   },
   {
@@ -363,6 +394,7 @@ const titles = [
     accent: 2569271,
     creators: ['Roland Emmerich'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956541216)
   },
   {
@@ -374,6 +406,7 @@ const titles = [
     accent: 11913428,
     creators: ['Seth Gordon'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956614605)
   },
   {
@@ -385,6 +418,7 @@ const titles = [
     accent: 2369848,
     creators: ['Steven Knight'],
     seasonCount: 6,
+    watched: false,
     createdAt: new Date(1794956778112)
   },
   {
@@ -396,6 +430,7 @@ const titles = [
     accent: 2105118,
     creators: ['Francis Ford Coppola'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956815820)
   },
   {
@@ -407,6 +442,7 @@ const titles = [
     accent: 12433317,
     creators: ['Bruno Heller'],
     seasonCount: 7,
+    watched: false,
     createdAt: new Date(1794956890965)
   },
   {
@@ -418,6 +454,7 @@ const titles = [
     accent: 12303251,
     creators: ['Josh Heald', 'Hayden Schlossberg', 'Jon Hurwitz'],
     seasonCount: 6,
+    watched: false,
     createdAt: new Date(1794956895036)
   },
   {
@@ -429,6 +466,7 @@ const titles = [
     accent: 8951737,
     creators: ['David Leitch'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794956918353)
   },
   {
@@ -440,6 +478,7 @@ const titles = [
     accent: 15177476,
     creators: ['Alexi Hawley'],
     seasonCount: 9,
+    watched: false,
     createdAt: new Date(1794957013893)
   },
   {
@@ -451,6 +490,7 @@ const titles = [
     accent: 9830916,
     creators: ['Tom Kapinos'],
     seasonCount: 6,
+    watched: false,
     createdAt: new Date(1794957029593)
   },
   {
@@ -462,6 +502,7 @@ const titles = [
     accent: 3550004,
     creators: ['Roberto Santucci'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957159166)
   },
   {
@@ -473,6 +514,7 @@ const titles = [
     accent: 4732200,
     creators: ['John Lasseter'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957200546)
   },
   {
@@ -484,6 +526,7 @@ const titles = [
     accent: 9669257,
     creators: ['John Lasseter'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957226395)
   },
   {
@@ -495,6 +538,7 @@ const titles = [
     accent: 12113387,
     creators: ['Robert Zemeckis'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957381489)
   },
   {
@@ -506,6 +550,7 @@ const titles = [
     accent: 2106661,
     creators: ['Christopher Nolan'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957404372)
   },
   {
@@ -517,6 +562,7 @@ const titles = [
     accent: 15979927,
     creators: ['Ridley Scott'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957424042)
   },
   {
@@ -528,6 +574,7 @@ const titles = [
     accent: 112361,
     creators: ['Steve Oedekerk'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957473227)
   },
   {
@@ -539,6 +586,7 @@ const titles = [
     accent: 1973790,
     creators: ['José Padilha'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957513360)
   },
   {
@@ -550,6 +598,7 @@ const titles = [
     accent: 16373176,
     creators: ['Rich Moore'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957570114)
   },
   {
@@ -561,6 +610,7 @@ const titles = [
     accent: 10934268,
     creators: ['Phil Lord', 'Christopher Miller'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957621225)
   },
   {
@@ -572,6 +622,7 @@ const titles = [
     accent: 5866916,
     creators: [],
     seasonCount: 2,
+    watched: false,
     createdAt: new Date(1794957678120)
   },
   {
@@ -583,6 +634,7 @@ const titles = [
     accent: 3614247,
     creators: ['James Manos Jr.'],
     seasonCount: 8,
+    watched: false,
     createdAt: new Date(1794957772183)
   },
   {
@@ -594,6 +646,7 @@ const titles = [
     accent: 1254951,
     creators: ['Charlie Brooker'],
     seasonCount: 7,
+    watched: false,
     createdAt: new Date(1794957814935)
   },
   {
@@ -605,6 +658,7 @@ const titles = [
     accent: 3356993,
     creators: ['Lauren Schmidt Hissrich'],
     seasonCount: 4,
+    watched: false,
     createdAt: new Date(1794957851425)
   },
   {
@@ -616,6 +670,7 @@ const titles = [
     accent: 5662054,
     creators: ['Craig Thomas', 'Carter Bays'],
     seasonCount: 9,
+    watched: false,
     createdAt: new Date(1794957878851)
   },
   {
@@ -627,6 +682,7 @@ const titles = [
     accent: 10717800,
     creators: ['Chris Rock', 'Ali LeRoi'],
     seasonCount: 4,
+    watched: false,
     createdAt: new Date(1794957903868)
   },
   {
@@ -638,6 +694,7 @@ const titles = [
     accent: 6727876,
     creators: ['Chuck Lorre', 'Bill Prady'],
     seasonCount: 12,
+    watched: false,
     createdAt: new Date(1794957924525)
   },
   {
@@ -649,6 +706,7 @@ const titles = [
     accent: 6895384,
     creators: ['Marc Richards'],
     seasonCount: 1,
+    watched: false,
     createdAt: new Date(1794957970212)
   },
   {
@@ -660,6 +718,7 @@ const titles = [
     accent: 2236191,
     creators: ['Gore Verbinski'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794957997542)
   },
   {
@@ -671,6 +730,7 @@ const titles = [
     accent: 2367557,
     creators: ['Andrew Stanton'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958261401)
   },
   {
@@ -682,6 +742,7 @@ const titles = [
     accent: 15459546,
     creators: ['Andrew Stanton'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958294683)
   },
   {
@@ -693,6 +754,7 @@ const titles = [
     accent: 174308,
     creators: ['George Miller'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958363179)
   },
   {
@@ -704,6 +766,7 @@ const titles = [
     accent: 2630424,
     creators: ['Steven Spielberg'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958387796)
   },
   {
@@ -715,6 +778,7 @@ const titles = [
     accent: 11065576,
     creators: ['Chris Buck', 'Ash Brannon'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958415627)
   },
   {
@@ -726,6 +790,7 @@ const titles = [
     accent: 1481143,
     creators: ['Ron Clements', 'John Musker'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958444021)
   },
   {
@@ -737,6 +802,7 @@ const titles = [
     accent: 280711,
     creators: ['Chris Sanders', 'Dean DeBlois'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958484344)
   },
   {
@@ -748,6 +814,7 @@ const titles = [
     accent: 16250055,
     creators: ['Wolfgang Petersen'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958548961)
   },
   {
@@ -759,6 +826,7 @@ const titles = [
     accent: 10847801,
     creators: ['Chris Renaud'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958582844)
   },
   {
@@ -770,6 +838,7 @@ const titles = [
     accent: 2039582,
     creators: ['Stephen Sommers'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958624092)
   },
   {
@@ -781,6 +850,7 @@ const titles = [
     accent: 3683124,
     creators: ['Mike Mitchell'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958661618)
   },
   {
@@ -792,6 +862,7 @@ const titles = [
     accent: 3679009,
     creators: ['Genndy Tartakovsky'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794958693232)
   },
   {
@@ -803,6 +874,7 @@ const titles = [
     accent: 6711589,
     creators: ['Tom Shadyac'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1794970869693)
   },
   {
@@ -814,6 +886,7 @@ const titles = [
     accent: 14018025,
     creators: ['Allan Deberton'],
     seasonCount: 0,
+    watched: false,
     createdAt: new Date(1795073396472)
   }
 ] as const satisfies readonly Title[]
