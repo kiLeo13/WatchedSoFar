@@ -3,3 +3,9 @@
 
   font-family: Outfit, Arial, Helvetica, sans-serif;
 }
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+}
