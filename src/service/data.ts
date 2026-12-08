@@ -1,9 +1,9 @@
-export type MovieList<TMovies extends readonly Movie[]> = {
-  upNextId: TMovies[number]['id']
-  movies: TMovies
+export type TitleList<TTitles extends readonly Title[]> = {
+  upNextId: TTitles[number]['id']
+  titles: TTitles
 }
 
-export type Movie = {
+export type Title = {
   id: number
   title: string
   releaseDate: Date
@@ -23,7 +23,7 @@ export function toBackdropUrl(backdropPath: string): string {
   return `https://image.tmdb.org/t/p/w1280${backdropPath}`
 }
 
-const movies = [
+const titles = [
   {
     id: 930094,
     title: 'Red, White & Royal Blue',
@@ -816,9 +816,21 @@ const movies = [
     seasonCount: 0,
     createdAt: new Date(1795073396472)
   }
-] as const satisfies readonly Movie[]
+] as const satisfies readonly Title[]
 
 export const data = {
   upNextId: 930094,
-  movies: movies
-} satisfies MovieList<typeof movies>
+  titles: titles
+} satisfies TitleList<typeof titles>
+
+type TitlesResponse = {
+  titles: Title[]
+  upNext: Title
+}
+
+export function getTitles(): TitlesResponse {
+  return {
+    titles: data.titles.filter((t) => t.id !== data.upNextId),
+    upNext: data.titles.find((t) => t.id === data.upNextId)! // Haha trust me, it will be there
+  }
+}
