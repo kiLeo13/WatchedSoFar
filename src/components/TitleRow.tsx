@@ -2,6 +2,7 @@ import type { JSX } from 'react/jsx-runtime'
 import { toPosterUrl, type Title } from '../service/data'
 
 import { RowField } from './RowField'
+import { formatDate } from '../utils/timeUtils'
 
 import styles from './TitleRow.module.css'
 
@@ -37,14 +38,6 @@ export function TitleRow({ movie }: TitleRowProps): JSX.Element {
       </div>
     </li>
   )
-}
-
-function formatDate(date: Date): string {
-  return date.toLocaleDateString('pt-BR', {
-    day: '2-digit',
-    month: '2-digit',
-    year: 'numeric'
-  })
 }
 
 function fmtSeasons(count: number): string {
