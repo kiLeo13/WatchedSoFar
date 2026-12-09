@@ -5,11 +5,18 @@
   width: 100%;
   border-radius: 12px;
   background-color: rgba(145, 137, 156, 0.15);
+  flex-shrink: 0;
   overflow: hidden;
 }
 
+.mediaHeader {
+  position: relative;
+}
+
 .poster {
+  display: block;
   width: 100%;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
 }
 
@@ -21,14 +28,15 @@
   background-color: rgba(0, 0, 0, 0.5);
   padding: 3px 6px;
   border-radius: 6px;
+  font-size: 13px;
 }
 
 .content {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
   padding: var(--content-padding);
-  padding-top: 8px;
+  padding-top: 10px;
 }
 
 .title {
@@ -36,26 +44,48 @@
 }
 
 .synopsis {
-  margin: 3px 0 0 0;
+  margin: 4px 0 0 0;
   font-size: 12px;
-  line-height: 15px;
+  line-height: 16px;
   font-weight: 350;
   color: rgba(234, 226, 255, 0.596);
 }
 
-.genres {
-  font-size: 14px;
+.footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .body {
   display: flex;
   flex-direction: column;
   gap: 3px;
+  min-width: 0;
+  flex: 1;
 }
 
 .classification {
   height: 40px;
-  bottom: var(--content-padding);
-  right: var(--content-padding);
-  position: absolute;
+  width: auto;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .container {
+    --content-padding: 12px;
+  }
+
+  .title {
+    font-size: 1.2rem;
+  }
+
+  .body {
+    font-size: 13px;
+  }
+
+  .classification {
+    height: 34px;
+  }
 }

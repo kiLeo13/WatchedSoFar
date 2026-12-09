@@ -1,9 +1,24 @@
 .field {
   display: flex;
+  align-items: baseline;
   gap: 5px;
+  min-width: 0;
 }
 
 .fieldLabel {
   color: rgba(240, 230, 255, 0.5);
   font-weight: 400;
+  flex-shrink: 0;
+}
+
+.fieldValue {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 380px) {
+  .field {
+    flex-wrap: wrap;
+    gap: 1px 5px;
+  }
 }

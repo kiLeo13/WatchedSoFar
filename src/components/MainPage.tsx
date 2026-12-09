@@ -23,7 +23,7 @@ export function MainPage(): JSX.Element {
         </header>
         <div className={styles.contents}>
           <aside className={styles.left}>
-            <h2>Próximo</h2>
+            <h2 className={styles.sectionTitle}>Próximo</h2>
             <UpNextCard title={titles.upNext} />
           </aside>
           <div className={styles.divider} />
