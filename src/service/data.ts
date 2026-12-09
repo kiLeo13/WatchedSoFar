@@ -103,6 +103,24 @@ const titles = [
     voteAvg: 8.7
   },
   {
+    id: 11688,
+    title: "The Emperor's New Groove",
+    releaseDate: '2000-12-15',
+    posterPath: '/wwbgkXQBEKtnyIJapk6gUgWkVw8.jpg',
+    backdropPath: '/mZj8EUr6F1x2PWZjKPxaeYd5WRw.jpg',
+    accent: 7915754,
+    creators: ['Mark Dindal'],
+    seasonCount: 0,
+    watched: false,
+    createdAt: '2026-12-09T05:57:11.328Z',
+    synopsis:
+      'Divirta-se com o arrogante imperador Kuzco que é transformado em Ihama pela malvada conselheira Yzma e seu capanga bonitão Kronk, para governar o reino. Agora o imperador, que sempre teve o mundo a seus pés, tem de se aliar a um caipira simpático chamado Pacha. Mas será que essa realeza tão antipática conseguirá mudar, tornando-se uma pessoa mais bondosa e gentil?',
+    genres: ['Aventura', 'Animação', 'Comédia', 'Família', 'Fantasia'],
+    ageRating: 'L',
+    runtime: 78,
+    voteAvg: 7.564
+  },
+  {
     id: 597,
     title: 'Titanic',
     releaseDate: '1997-12-18T00:00:00.000Z',
