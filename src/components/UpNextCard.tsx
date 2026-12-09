@@ -13,28 +13,44 @@ type UpNextCardProps = {
 export function UpNextCard({ title }: UpNextCardProps): JSX.Element {
   return (
     <div className={styles.container}>
-      <img
-        className={styles.poster}
-        src={toBackdropUrl(title.backdropPath)}
-        alt={title.title}
-        draggable={false}
-      />
+      <header>
+        <img
+          className={styles.poster}
+          src={toBackdropUrl(title.backdropPath)}
+          alt={title.title}
+          draggable={false}
+        />
+        <div className={styles.rating}>Nota {title.voteAvg.toFixed(2)}</div>
+      </header>
       <div className={styles.content}>
-        <header>
+        <div>
           <h2 className={styles.title}>{title.title}</h2>
           <p className={styles.synopsis}>{title.synopsis}</p>
-        </header>
+        </div>
         <div className={styles.body}>
           <RowField label="Gêneros" value={fmtGenres(title.genres)} />
           <RowField label="Publicado" value={formatDate(new Date(title.releaseDate))} />
+
+          {title.runtime && <RowField label="Duração" value={fmtRuntime(title.runtime)} />}
         </div>
         <img
           className={styles.classification}
+          draggable={false}
           src={`/classifications/class_${title.ageRating}.png`}
         />
       </div>
     </div>
   )
+}
+
+function fmtRuntime(runtime: number): string {
+  const hours = Math.floor(runtime / 60)
+  const minutes = runtime % 60
+
+  if (hours === 0) return `${minutes}m`
+  if (minutes === 0) return `${hours}h`
+
+  return `${hours}h ${minutes}m`
 }
 
 function fmtGenres(genres: string[]): string {

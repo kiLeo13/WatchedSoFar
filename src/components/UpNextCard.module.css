@@ -1,4 +1,6 @@
 .container {
+  --content-padding: 15px;
+
   position: relative;
   width: 100%;
   border-radius: 12px;
@@ -11,9 +13,17 @@
   object-fit: cover;
 }
 
-.content {
-  --content-padding: 15px;
+.rating {
+  position: absolute;
+  display: flex;
+  top: var(--content-padding);
+  right: var(--content-padding);
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 3px 6px;
+  border-radius: 6px;
+}
 
+.content {
   display: flex;
   flex-direction: column;
   gap: 10px;
