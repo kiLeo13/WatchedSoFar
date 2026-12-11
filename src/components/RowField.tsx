@@ -1,10 +1,11 @@
 import type { JSX } from 'react/jsx-runtime'
+import type { ReactNode } from 'react'
 
 import styles from './RowField.module.css'
 
 type RowFieldProps = {
   label: string
-  value: string
+  value: ReactNode
 }
 
 export function RowField({ label, value }: RowFieldProps): JSX.Element {
