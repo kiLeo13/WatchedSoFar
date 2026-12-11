@@ -1347,7 +1347,7 @@ const titles = [
 ] as const satisfies readonly Title[]
 
 export const data = {
-  upNextId: 930094,
+  upNextId: 301507,
   titles: titles
 } satisfies TitleList<typeof titles>
 
