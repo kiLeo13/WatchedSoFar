@@ -3,6 +3,8 @@ export type TitleList<TTitles extends readonly Title[]> = {
   titles: TTitles
 }
 
+export type Status = 'enqueued' | 'watching'
+
 export type Title = {
   id: number
   title: string
@@ -1351,14 +1353,22 @@ export const data = {
   titles: titles
 } satisfies TitleList<typeof titles>
 
+export type UpNext = {
+  title: Title
+  status: Status
+}
+
 type TitlesResponse = {
   titles: Title[]
-  upNext: Title
+  upNext: UpNext
 }
 
 export function getTitles(): TitlesResponse {
   return {
     titles: data.titles.filter((t) => t.id !== data.upNextId),
-    upNext: data.titles.find((t) => t.id === data.upNextId)! // Haha trust me, it will be there
+    upNext: {
+      title: data.titles.find((t) => t.id === data.upNextId)!, // Haha trust me, it will be there
+      status: 'watching'
+    }
   }
 }

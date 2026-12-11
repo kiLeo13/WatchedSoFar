@@ -89,3 +89,19 @@
     height: 34px;
   }
 }
+
+.status {
+  position: relative;
+}
+
+.status::after {
+  content: '';
+  display: inline-block;
+  height: 5px;
+  width: 5px;
+  margin-left: 4px;
+  vertical-align: middle;
+  border-radius: 9999px;
+
+  background-color: rgb(77, 228, 77);
+}

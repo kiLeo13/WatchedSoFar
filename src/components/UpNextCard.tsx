@@ -1,5 +1,6 @@
 import type { JSX } from 'react/jsx-runtime'
-import { toBackdropUrl, type Title } from '../service/data'
+import type { ReactNode } from 'react'
+import { toBackdropUrl, type Status, type UpNext } from '../service/data'
 
 import { RowField } from './RowField'
 import { formatDate } from '../utils/timeUtils'
@@ -7,10 +8,12 @@ import { formatDate } from '../utils/timeUtils'
 import styles from './UpNextCard.module.css'
 
 type UpNextCardProps = {
-  title: Title
+  upNext: UpNext
 }
 
-export function UpNextCard({ title }: UpNextCardProps): JSX.Element {
+export function UpNextCard({ upNext }: UpNextCardProps): JSX.Element {
+  const title = upNext.title
+
   return (
     <div className={styles.container}>
       <header className={styles.mediaHeader}>
@@ -29,6 +32,7 @@ export function UpNextCard({ title }: UpNextCardProps): JSX.Element {
         </div>
         <div className={styles.footer}>
           <div className={styles.body}>
+            <RowField label="Status" value={getStatusNode(upNext.status)} />
             <RowField label="Gêneros" value={fmtGenres(title.genres)} />
             <RowField label="Publicado" value={formatDate(new Date(title.releaseDate))} />
 
@@ -58,4 +62,12 @@ function fmtRuntime(runtime: number): string {
 
 function fmtGenres(genres: string[]): string {
   return genres.join(', ')
+}
+
+function getStatusNode(stat: Status): ReactNode {
+  if (stat === 'enqueued') {
+    return 'Na fila'
+  }
+
+  return <div className={styles.status}>Assistindo</div>
 }
