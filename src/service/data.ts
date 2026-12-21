@@ -118,7 +118,7 @@ const titles = [
     synopsis:
       'Divirta-se com o arrogante imperador Kuzco que é transformado em Ihama pela malvada conselheira Yzma e seu capanga bonitão Kronk, para governar o reino. Agora o imperador, que sempre teve o mundo a seus pés, tem de se aliar a um caipira simpático chamado Pacha. Mas será que essa realeza tão antipática conseguirá mudar, tornando-se uma pessoa mais bondosa e gentil?',
     genres: ['Aventura', 'Animação', 'Comédia', 'Família', 'Fantasia'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 78,
     voteAvg: 7.564
   },
@@ -190,7 +190,7 @@ const titles = [
     synopsis:
       'Um arquiteto casado e com filhos está cada vez mais frustrado por passar a maior parte de seu tempo trabalhando. Um dia, ele encontra um inventor excêntrico que lhe dá um controle remoto universal, com capacidade de acelerar o tempo.',
     genres: ['Comédia', 'Drama', 'Fantasia'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 107,
     voteAvg: 6.318
   },
@@ -244,7 +244,7 @@ const titles = [
     synopsis:
       'Quando Larry Daley é contratado como guarda noturno no museu, ele logo descobre que todos os seres do museu ganham vida após o pôr-do-sol. Logo de cara, Larry se vê frente a frente com um brincalhão esqueleto de T. Rex, mas também é cercado por exércitos de minúsculos soldados romanos e por caubóis armados. Para completar, há um macaquinho endiabrado que o deixa maluco! Mas talvez ele consiga descobrir um modo de controlar o caos e tornar-se um herói aos olhos de seu filho.',
     genres: ['Fantasia', 'Família', 'Comédia'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 108,
     voteAvg: 6.602
   },
@@ -334,7 +334,7 @@ const titles = [
     synopsis:
       'Vinte mil anos atrás, num mundo coberto de gelo, o mamute Manfred e a preguiça Sid resgatam um bebê humano órfão. Agora, os dois vão enfrentar muitas aventuras até devolver o filhote de gente à sua tribo, que migrou para um novo acampamento.',
     genres: ['Animação', 'Comédia', 'Família', 'Aventura'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 82,
     voteAvg: 7.389
   },
@@ -370,7 +370,7 @@ const titles = [
     synopsis:
       'Em um pântano distante vive Shrek, um ogro solitário que vê, sem mais nem menos, sua vida ser invadida por uma série de personagens de contos de fada. Todos eles foram expulsos de suas casas pelo maligno Lorde Farquaad. Determinado a recuperar a tranquilidade, Shrek faz um acordo com Farquaad: todos os personagens poderão retornar aos seus lares se ele e seu amigo Burro resgatarem uma princesa que foi aprisionada por um dragão.',
     genres: ['Animação', 'Comédia', 'Fantasia', 'Aventura', 'Família'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 90,
     voteAvg: 7.8
   },
@@ -514,7 +514,7 @@ const titles = [
     synopsis:
       'O leão Alex é a grande atração do zoológico do Central Park, em Nova York. Ele e seus melhores amigos, a zebra Marty, a girafa Melman e a hipopótamo Gloria, sempre passaram a vida em cativeiro e desconhecem o que é morar na selva. Curioso em saber o que há por trás dos muros do zoo, Marty decide fugir e explorar o mundo. Ao perceberem, Alex, Gloria e Melman decidem partir à sua procura. O trio encontra Marty na estação Grand Central do metrô, mas antes que consigam voltar para casa são atingidos por dardos tranquilizantes e capturados. Embarcados em um navio rumo à África, eles acabam na ilha de Madagascar, onde precisam encontrar meios de sobrevivência em uma selva verdadeira.',
     genres: ['Aventura', 'Animação', 'Comédia', 'Família'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 86,
     voteAvg: 6.935
   },
@@ -784,7 +784,7 @@ const titles = [
     synopsis:
       'Ao viajar para a Califórnia, o famoso carro de corridas Relâmpago McQueen se perde e vai parar em Radiator Springs, uma cidadezinha na Rota 66. Ele conhece novos amigos e aprende lições que mudam sua forma de encarar a vida.',
     genres: ['Animação', 'Aventura', 'Comédia', 'Família'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 117,
     voteAvg: 7.067
   },
@@ -802,7 +802,7 @@ const titles = [
     synopsis:
       'Buzz Lightyear é o novo e sofisticado astronauta de brinquedo do garoto Andy. Buzz não imaginava que encontraria um rival: Woody, um cowboy de brinquedo que, dominado pelo ciúme, acredita ter perdido um lugar precioso no coração do seu dono. Os dois brinquedos vivem brigando até que vão parar nas garras do vizinho, um verdadeiro destruidor de brinquedos. Agora, mais do que nunca, Buzz e Woody precisam precisam se unir para escapar do perigo. Com a ajuda de seus amigos da caixa de brinquedos, eles vão viver uma incrível aventura.',
     genres: ['Família', 'Comédia', 'Animação', 'Aventura'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 81,
     voteAvg: 7.99
   },
@@ -874,7 +874,7 @@ const titles = [
     synopsis:
       'Otis (Kevin James) é um bezerro de bem com a vida, que vive em uma fazenda e adora dançar, cantar e se divertir pregando peças nos humanos. Ao contrário de seus pais, Ben (Sam Elliott) e Miles (Danny Glover), Otis não está preocupado em esconder dos humanos os talentos que os animais da fazenda possuem. Até ser colocado à prova, quando precisa demonstrar coragem e responsabilidade.',
     genres: ['Animação', 'Comédia', 'Família'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 90,
     voteAvg: 5.992
   },
@@ -910,7 +910,7 @@ const titles = [
     synopsis:
       'Ralph está cansado de ser desprezado no seu próprio jogo de fliperama. Para ganhar a atenção do herói Felix e todos os outros personagens, o vilão tem um plano e sai em busca de uma medalha, com a intenção de provar o seu valor.',
     genres: ['Família', 'Animação', 'Comédia', 'Aventura'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 108,
     voteAvg: 7.359
   },
@@ -928,7 +928,7 @@ const titles = [
     synopsis:
       'As invenções de Flint nunca deram certo. Contudo, sua vida melhora quando ele cria uma máquina que faz com que chova comida do céu, mas tudo se descontrola quando a máquina começa a desencadear tornados de esparguete e almôndegas gigantes!',
     genres: ['Animação', 'Comédia', 'Família'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 90,
     voteAvg: 6.7
   },
@@ -946,7 +946,7 @@ const titles = [
     synopsis:
       'Nesta série, baseada na lendária marca de brinquedo, uma equipe de pilotos de elite de cinco veículos tem a missão de salvar a Terra de duas espécies de invasores alienígenas.',
     genres: ['Animação', 'Sci-Fi & Fantasy', 'Action & Adventure', 'Família'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: null,
     voteAvg: 8.58
   },
@@ -1072,7 +1072,7 @@ const titles = [
     synopsis:
       'Os caça-fantasmas é uma série animada de televisão criado pela Filmation e distribuído pela Tribune Entertainment e lançado após o sucesso do filme de 1984 Ivan Reitman e Columbia Pictures\' os caça-fantasmas. Que decorreu de 8 de setembro a 5 de dezembro de 1986 em syndication diurna e produzidos 65 episódios. O desenho foi baseado em um programa de televisão live-action de 1975 intitulado The Ghost Busters. Não é deve ser confundido com o desenho animado The Real Ghostbusters, que foi baseado no filme de 1984, os caça-fantasmas. Columbia Pictures teve de obter os direitos sobre o nome de Filmation para seu filme, e depois os caça-fantasmas foi um sucesso, a Filmation entrou em produção com sua série de animação baseado nos personagens de sua série. A série é tecnicamente chamada simplesmente de "Ghostbusters", mas versões home vídeo usavam o nome de "Ghostbusters da Filmation" para evitar confusão. Reprises do programa atualmente ar no Qubo Night Owl e na rede de televisão Retro. A série também pode ser vista no Hulu.',
     genres: ['Mistério', 'Animação', 'Comédia', 'Kids'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: null,
     voteAvg: 6.86
   },
@@ -1108,7 +1108,7 @@ const titles = [
     synopsis:
       'Nemo, um jovem peixe-palhaço aventureiro, é inesperadamente levado de sua casa na Grande Barreira de Corais para o aquário do consultório de um dentista. Cabe ao seu preocupado pai Marlin e à simpática mas esquecida peixe Dory trazer Nemo para casa - encontrando tubarões vegetarianos, tartarugas surfistas, medusas hipnóticas, gaivotas esfomeadas e muito mais pelo caminho.',
     genres: ['Animação', 'Família', 'Aventura'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 100,
     voteAvg: 7.824
   },
@@ -1126,7 +1126,7 @@ const titles = [
     synopsis:
       'No ano 2800, num planeta Terra devastado e sem vida, depois de centenas de anos solitários a fazer aquilo para que foi construído - limpar o planeta de lixo - o pequeno robô WALL-E descobre uma nova missão na sua vida quando conhece uma moderna e brilhante robô exploradora chamada EVE. Os dois vão viajar pela galáxia e viver uma aventura emocionante e inesquecível.',
     genres: ['Animação', 'Família', 'Ficção científica'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 97,
     voteAvg: 8.1
   },
@@ -1144,7 +1144,7 @@ const titles = [
     synopsis:
       'Os pinguins imperadores nasceram para cantar. Todos eles, a não ser o jovem Mano, que parece ter nascido para sapatear...  Esse comportamento pouco comum para um pinguim acaba cavando a saída de Mano da Terra do Imperador e o lança em um mundo enorme e frio. Acompanhado por amigos e por um bando de pinguins diferentes liderados pelo divertido Amoroso. Mano embarca em uma jornada épica e definitiva para sua vida, que prova que sendo fiel aquilo que acredita, qualquer pessoa pode fazer diferença no mundo.',
     genres: ['Animação', 'Comédia', 'Família'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 108,
     voteAvg: 6.234
   },
@@ -1180,7 +1180,7 @@ const titles = [
     synopsis:
       'Cadu Maverick (Shia LaBeouf) é um jovem pinguim, que tem o lendário surfista Big Z como ídolo. Um dia ele decide deixar sua família e sua cidade, Shiverpool, na Antártida, para participar do Big Z Memorial Surf Off, um torneio de surf realizado na ilha Pen-Gu. Cadu acredita que caso vença o torneio ganhará respeito e admiração, seu grande sonho. Mas lá ele conhece um veterano surfista chamado Grego (Jeff Bridges), com quem aprende que o campeão nem sempre é aquele que chega em 1º lugar nas competições.',
     genres: ['Animação', 'Comédia', 'Família'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 98,
     voteAvg: 6.538
   },
@@ -1198,7 +1198,7 @@ const titles = [
     synopsis:
       'Moana Waialiki é uma corajosa jovem, filha do chefe de uma tribo na Oceania, vinda de uma longa linhagem de navegadores. Querendo descobrir mais sobre seu passado e ajudar a família, ela resolve partir em busca de seus ancestrais, habitantes de uma ilha mítica que ninguém sabe onde é. Acompanhada pelo lendário semideus Maui, Moana começa sua jornada em mar aberto, onde enfrenta terríveis criaturas marinhas e descobre histórias do submundo.',
     genres: ['Aventura', 'Comédia', 'Família', 'Animação'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 107,
     voteAvg: 7.564
   },
@@ -1216,7 +1216,7 @@ const titles = [
     synopsis:
       'Lilo é uma garotinha de cinco anos que ama cuidar de animais. Um dia ela adota um cachorro e decide chamá-lo de Stitch. O que ela não sabe é que Stitch é um alienígena e um dos criminosos mais perigosos da galáxia. Agora, para escapar de seus captores que ainda o persegue, Stitch decide se passar por um cachorro comum, criando com o tempo um laço de amizade com Lilo.',
     genres: ['Animação', 'Família', 'Comédia', 'Ficção científica'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 85,
     voteAvg: 7.559
   },
@@ -1252,7 +1252,7 @@ const titles = [
     synopsis:
       'O menino Ted (Zac Efron) descobriu que o sonho de sua paixão, a bela Audrey (Taylor Swift), é ver uma árvore de verdade, algo em extinção. Disposto a realizar este desejo, ele embarca numa aventura por uma terra desconhecida, cheia de cor, natureza e árvores. É lá que conhece também o simpático e ao mesmo tempo rabugento Lorax (Danny DeVito), uma criatura curiosa preocupada com o futuro de seu próprio mundo.',
     genres: ['Animação', 'Família'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 86,
     voteAvg: 6.548
   },
@@ -1288,7 +1288,7 @@ const titles = [
     synopsis:
       'Tronco (Justin Timberlake) parte para uma jornada de descobertas e aventuras ao lado de Poppy (Anna Kendrick), líder dos Trolls. Inicialmente inimigos, conforme os desafios são superados eles descobrem que no fundo combinam.',
     genres: ['Aventura', 'Animação', 'Comédia', 'Família', 'Fantasia'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 90,
     voteAvg: 6.6
   },
@@ -1306,7 +1306,7 @@ const titles = [
     synopsis:
       'O Hotel Transilvânia é um resort cinco estrelas que serve de refúgio para que os monstros possam descansar do árduo trabalho de perseguir e assustar os humanos. O local é comandado pelo Conde Drácula, que resolve convidar os amigos para comemorar o 118º aniversário de sua filha, Mavis. O que ele não esperava era que Jonathan, um humano sem noção, fosse aparecer no local justo quando o hotel está repleto de convidados e, ainda por cima, se apaixonasse por Mavis.',
     genres: ['Animação', 'Comédia', 'Família', 'Fantasia'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 91,
     voteAvg: 6.975
   },
@@ -1324,7 +1324,7 @@ const titles = [
     synopsis:
       'Um falante advogado habituado a mentir que, por causa do pedido de aniversário de seu filho, se vê forçado a falar somente a verdade nas próximas 24 horas.',
     genres: ['Comédia', 'Fantasia'],
-    ageRating: 'L',
+    ageRating: 'l',
     runtime: 86,
     voteAvg: 6.722
   },
