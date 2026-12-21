@@ -59,7 +59,7 @@ const titles = [
     accent: 4866873,
     creators: ['Luca Guadagnino'],
     seasonCount: 0,
-    watched: false,
+    watched: true,
     createdAt: '2026-11-15T04:02:18.358Z',
     synopsis:
       'O sensível e único filho da família americana com ascendência italiana e francesa Perlman, Elio está enfrentando outro verão preguiçoso na casa de seus pais na bela e lânguida paisagem italiana quando Oliver, um acadêmico que veio ajudar a pesquisa de seu pai, chega.',
@@ -185,7 +185,7 @@ const titles = [
     accent: 2171940,
     creators: ['Frank Coraci'],
     seasonCount: 0,
-    watched: false,
+    watched: true,
     createdAt: '2026-11-17T22:36:31.691Z',
     synopsis:
       'Um arquiteto casado e com filhos está cada vez mais frustrado por passar a maior parte de seu tempo trabalhando. Um dia, ele encontra um inventor excêntrico que lhe dá um controle remoto universal, com capacidade de acelerar o tempo.',
@@ -257,7 +257,7 @@ const titles = [
     accent: 4465184,
     creators: ['Chuck Russell'],
     seasonCount: 0,
-    watched: false,
+    watched: true,
     createdAt: '2026-11-17T22:43:46.931Z',
     synopsis:
       'Em Edge City vive Stanley Ipkiss, um cara decente que trabalha em um banco, mas é socialmente desajeitado e sem muito sucesso com as mulheres. Após um dos piores dias da sua vida, ele acha no mar a estranha máscara de Loki, um deus escandinavo. Quando Stanley coloca a máscara, se transforma em "O Máskara", um ser com o rosto verde que possui a coragem para fazer as coisas mais arriscadas e divertidas que Stanley receia fazer, inclusive flertar com Tina Carlyle, a bela e sensual cantora que se apresenta no Coco Bongo, a discoteca do momento. O Máskara tem velocidade sobre-humana e um humor não-convencional e, enquanto isto, o gângster Dorian Tyrrell, que namora Tina, se esforça para destruir o Máskara e se apoderar da máscara para usar seus poderes para o mal.',
@@ -1349,7 +1349,7 @@ const titles = [
 ] as const satisfies readonly Title[]
 
 export const data = {
-  upNextId: 301507,
+  upNextId: 76492,
   titles: titles
 } satisfies TitleList<typeof titles>
 
@@ -1368,7 +1368,7 @@ export function getTitles(): TitlesResponse {
     titles: data.titles.filter((t) => t.id !== data.upNextId),
     upNext: {
       title: data.titles.find((t) => t.id === data.upNextId)!, // Haha trust me, it will be there
-      status: 'watching'
+      status: 'enqueued'
     }
   }
 }
