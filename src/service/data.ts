@@ -185,6 +185,108 @@ const titles = [
     voteAvg: 7.229
   },
   {
+    id: 400106,
+    title: 'Bright',
+    releaseDate: '2017-12-22',
+    posterPath: '/whkT53Sv2vKAUiknQ13pqcWaPXB.jpg',
+    backdropPath: '/hu4psJoKxDYezvvS4GlLF531fom.jpg',
+    creators: ['David Ayer'],
+    seasonCount: 0,
+    watched: false,
+    createdAt: '2026-12-21T21:30:03.109Z',
+    synopsis:
+      'Em um mundo habitado por diferentes espécies, um policial humano e seu parceiro orc encontram um artefato que os coloca no centro de uma profética guerra por território.',
+    genres: ['Fantasia', 'Ação', 'Thriller'],
+    ageRating: '16',
+    runtime: 117,
+    voteAvg: 6.162
+  },
+  {
+    id: 12153,
+    title: 'White Chicks',
+    releaseDate: '2004-06-23',
+    posterPath: '/aHTUpo45qy9QYIOnVITGGqLoVcA.jpg',
+    backdropPath: '/di47xqYMCYpjqwnqNlO17X5qXMX.jpg',
+    creators: ['Keenen Ivory Wayans'],
+    seasonCount: 0,
+    watched: false,
+    createdAt: '2026-12-21T21:34:03.109Z',
+    synopsis:
+      'O que acontece quando dois atrapalhados agentes do FBI se disfarçam de princesas mega-ricas para se infiltrarem na alta sociedade? O resultado é situações extremamente engraçadas e diversão total ao ver estes dois irmãos azarados transformando-se em duas senhoritas refinadas e com estilo!',
+    genres: ['Comédia', 'Crime'],
+    ageRating: '12',
+    runtime: 109,
+    voteAvg: 6.962
+  },
+  {
+    id: 630,
+    title: 'The Wizard of Oz',
+    releaseDate: '1939-08-21',
+    posterPath: '/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg',
+    backdropPath: '/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg',
+    creators: ['Victor Fleming'],
+    seasonCount: 0,
+    watched: false,
+    createdAt: '2026-12-21T21:37:03.109Z',
+    synopsis:
+      'Dorothy e seu cachorro Totó são levados para a terra mágica de Oz quando um ciclone passa pela fazenda de seus tios no Kansas. Eles viajam em direção à Cidade das Esmeraldas para encontrar o Mágico de Oz e no caminho encontram um Espantalho, que precisa de um cérebro, um Homem de Lata sem um coração e um Leão Covarde que quer coragem. O Mágico pede ao grupo que tragam a vassoura da Bruxa Malvada do Oeste a fim de ganharem sua ajuda.',
+    genres: ['Aventura', 'Fantasia', 'Família'],
+    ageRating: 'l',
+    runtime: 102,
+    voteAvg: 7.6
+  },
+  {
+    id: 350,
+    title: 'The Devil Wears Prada',
+    releaseDate: '2006-06-29',
+    posterPath: '/8912AsVuS7Sj915apArUFbv6F9L.jpg',
+    backdropPath: '/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg',
+    creators: ['David Frankel'],
+    seasonCount: 0,
+    watched: false,
+    createdAt: '2026-12-21T21:41:03.109Z',
+    synopsis:
+      'Andrea Sachs é uma jovem que conseguiu um emprego na Runaway Magazine, a mais importante revista de moda de Nova York. Ela passa a trabalhar como assistente de Miranda Priestly, principal executiva da revista. Apesar da chance que muitos sonhariam em conseguir, logo Andrea nota que trabalhar com Miranda não é tão simples assim.',
+    genres: ['Drama', 'Comédia'],
+    ageRating: 'l',
+    runtime: 109,
+    voteAvg: 7.429
+  },
+  {
+    id: 1824,
+    title: '50 First Dates',
+    releaseDate: '2004-02-13',
+    posterPath: '/lzUI2Cg7OMfcUNv3f7MywYNBjs6.jpg',
+    backdropPath: '/v8lPo8UWKyP2tIXD8N64HfNP4Pw.jpg',
+    creators: ['Peter Segal'],
+    seasonCount: 0,
+    watched: false,
+    createdAt: '2026-12-21T21:44:03.109Z',
+    synopsis:
+      'Henry Roth vive uma vida invejável em um paraíso havaiano, passando todas as noites com turistas exuberantes à procura de diversão na ilha. É uma bela vida, sem compromissos... até que ele conhece Lucy. Ele e Lucy se dão bem desde o início, mas, no dia seguinte, ela age como se não o conhecesse. Será que ele está levando o troco por todos os anos de cafajeste ou o quê? Na verdade, Lucy sofre de perda de memória recente, então, à noite, todo o seu dia é apagado de sua mente. Mas um homem apaixonado irá tentar de tudo para conquistar a mulher dos seus sonhos, e se isso significa ter que encontrar jeitos criativos de conquistá-la todos os dias, então Henry topa o desafio.',
+    genres: ['Comédia', 'Romance'],
+    ageRating: '12',
+    runtime: 99,
+    voteAvg: 6.883
+  },
+  {
+    id: 38365,
+    title: 'Grown Ups',
+    releaseDate: '2010-06-24',
+    posterPath: '/cQGM5k1NtU85n4TUlrOrwijSCcm.jpg',
+    backdropPath: '/kARonxQpuSZdFraTKlCThWOBCtu.jpg',
+    creators: ['Dennis Dugan'],
+    seasonCount: 0,
+    watched: false,
+    createdAt: '2026-12-21T21:47:03.109Z',
+    synopsis:
+      'A morte do treinador de basquete da infância de velhos amigos os reúne no mesmo lugar que celebraram um campeonato anos atrás. Os amigos, acompanhados de suas esposas e filhos, descobrem que idade não significa o mesmo que maturidade.',
+    genres: ['Comédia'],
+    ageRating: '12',
+    runtime: 102,
+    voteAvg: 6.439
+  },
+  {
     id: 11688,
     title: "The Emperor's New Groove",
     releaseDate: '2000-12-15',
