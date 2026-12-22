@@ -107,7 +107,7 @@ const titles = [
     backdropPath: '/m0eJc9CwCy5nowYQdNEaxkHHmj4.jpg',
     creators: ['Tom Shadyac'],
     seasonCount: 0,
-    watched: false,
+    watched: true,
     createdAt: '2026-12-21T21:10:03.109Z',
     synopsis:
       'Apesar de sua popularidade e do amor de sua namorada, o repórter Bruce Nolan continua achando o mundo injusto. Depois de viver o pior dia de sua existência, Bruce evoca Deus com toda a raiva do mundo. Aos gritos, diz que Deus além de arruinar sua vida, ainda por cima, não cuida direito da humanidade. Então Deus, responde e concede ao jornalista todo o Seu poder.',
@@ -209,7 +209,7 @@ const titles = [
     backdropPath: '/di47xqYMCYpjqwnqNlO17X5qXMX.jpg',
     creators: ['Keenen Ivory Wayans'],
     seasonCount: 0,
-    watched: false,
+    watched: true,
     createdAt: '2026-12-21T21:34:03.109Z',
     synopsis:
       'O que acontece quando dois atrapalhados agentes do FBI se disfarçam de princesas mega-ricas para se infiltrarem na alta sociedade? O resultado é situações extremamente engraçadas e diversão total ao ver estes dois irmãos azarados transformando-se em duas senhoritas refinadas e com estilo!',
@@ -1462,7 +1462,7 @@ const titles = [
 ] as const satisfies readonly Title[]
 
 export const data = {
-  upNextId: 310,
+  upNextId: 1824,
   titles: titles
 } satisfies TitleList<typeof titles>
 
